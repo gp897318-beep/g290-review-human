@@ -1,3 +1,7 @@
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/gp897318-beep/g290-review-human/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/gp897318-beep/g290-review-human/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+
 # Review Your Human, In One Line — make.fun entry
 
 Entry by **@g290** for the make.fun bounty
